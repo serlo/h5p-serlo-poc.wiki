@@ -74,6 +74,8 @@ Now you can see the rendered content:
 
 h5p contains an extensive set of information for developing content types: https://h5p.org/developers
 
+Overall file structure: https://h5p.org/specification
+
 Allowed file extensions: https://h5p.org/allowed-file-extensions
 
 JSON can be stored as semantic "text" (if encoded as base64 we can avoid html escapes): https://h5p.org/semantics
