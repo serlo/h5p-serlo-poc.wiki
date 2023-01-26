@@ -81,3 +81,5 @@ Allowed file extensions: https://h5p.org/allowed-file-extensions
 JSON can be stored as semantic "text" (if encoded as base64 we can avoid html escapes): https://h5p.org/semantics
 
 Content upgrades can be handled by a upgrade-script: https://h5p.org/documentation/developers/content-upgrade
+
+Bigger example of an upgrade script: https://github.com/h5p/h5p-interactive-video/blob/master/upgrades.js
